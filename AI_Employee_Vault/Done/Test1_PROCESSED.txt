@@ -1,8 +1,0 @@
-INVOICE - MONTHLY SUBSCRIPTION
-Vendor: GitHub Copilot
-Date: 2026-02-20
-
-Description: Monthly subscription renewal for 1 user.
-Total Amount: $10.00
-
-Please process this routine software expense and log it in the dashboard.
