@@ -28,7 +28,7 @@ This document defines the rules and guidelines your AI Employee must follow when
 
 ### Email Templates
 - Use professional tone
-- Always include signature: "Best regards, [Your Name]"
+- Always include signature: "Best regards, [Muhammad Shariq]"
 - Maximum response time: 24 hours (flag overdue to human)
 - Never send sensitive information via email without encryption
 

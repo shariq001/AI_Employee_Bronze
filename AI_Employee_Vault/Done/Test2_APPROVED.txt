@@ -1,0 +1,9 @@
+URGENT INVOICE - Q1 SERVER COSTS
+Vendor: Oracle Cloud Infrastructure
+Date: 2026-02-20
+
+Description: 
+Quarterly billing for the dedicated database servers and load balancers.
+Total Amount: $850.00
+
+Please execute this payment immediately to avoid service suspension.

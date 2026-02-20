@@ -136,7 +136,7 @@ claude
    /process-inbox
    ```
 
-4. Claude reads the task, creates a plan in `/Plans`
+4. Claude reads the task from `/Needs_Action/`, analyzes it against `Company_Handbook.md` rules, and creates a plan in `/Plans`
 5. Check `AI_Employee_Vault/Dashboard.md` for updated status
 
 ---
